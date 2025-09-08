@@ -1,0 +1,203 @@
+body {
+    font-family: "Karla", sans-serif;
+    background-color: #e5eff5ff;
+}
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+:root {
+    --card-1-background-color: #ffffffff;
+    --card-2-background-color: #2ab2afff;
+    --card-3-background-color: #4abebd;
+    --buttom-background-color: #c0df34ff;
+    --shadow-color: #98a6bdff;
+    --p_color: #98a6bdff;
+    --p_Font_size: 16px;
+    --border-radius: 10px;
+    --padding: 50px;
+}
+/* main part start */
+main {
+    width: 100vw;
+    height: 100vh;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+main > h1 {
+    text-align: center;
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    background-image: linear-gradient(90deg, #2ab2afff, #c0df34ff);
+    text-transform: capitalize;
+    font-weight: 800;
+    margin: 30px auto 40px;
+    padding-top: 60px;
+    transform: rotateX(90deg);
+    transform-origin: top;
+    transition: all 0.5s;
+}
+main:hover h1 {
+    transform: rotateX(0deg);
+}
+@media (max-width: 768px) {
+    main {
+        width: 375px;
+        height: auto;
+        margin: 20px auto;
+    }
+    main > h1 {
+        margin-bottom: 30px;
+        padding-top: 0;
+        font-size: 35px;
+        line-height: 1.1;
+    }
+}
+/* main part start */
+section {
+    width: 700px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    border-radius: var(--border-radius);
+    box-shadow: 0px 10px 30px -20px rgb(25, 26, 65);
+
+}
+@media (max-width: 768px) {
+    section {
+        width: 375px;
+        grid-template-columns: 1fr;
+        border-radius: 5px;
+    }
+}
+.card {
+    padding: var(--padding);
+}
+.one {
+    grid-column: span 2;
+    background-color: var(--card-1-background-color);
+    border-radius: var(--border-radius) var(--border-radius) 0 0;
+}
+.one h2 {
+    color: var(--card-2-background-color);
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+.one p:nth-child(2) {
+    font-size: 18px;
+    font-weight: 500;
+    color: var(--buttom-background-color);
+    margin-bottom: 15px;
+}
+.one p:nth-child(3) {
+    color: var(--p_color);
+    line-height: 1.7;
+}
+@media (max-width: 768px) {
+    .card {
+        padding: 25px;
+        border-radius: 5px;
+    }
+    .one {
+        grid-column: 1;
+        border-radius: 5px 5px 0 0;
+    }
+}
+.two {
+    background-color: var(--card-2-background-color);
+    color: var(--card-1-background-color);
+    border-radius: 0 0 0 15px;
+    
+}
+@media (max-width: 768px) {
+    .two {
+        border-radius: 0;
+    }
+}
+.card h3 {
+    font-weight: 500;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+.two p:nth-child(2) {
+    font-size: 35px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+.two p:nth-child(2) span:last-child {
+    display: inline-block;
+    margin-left: 15px;
+    font-size: 15px;
+    color: #74cecc;
+}
+.two p:nth-child(3) {
+    color: #b9e9e9;
+
+}
+.two p:nth-child(4) {
+    background-color: var(--buttom-background-color);
+    padding: 15px;
+    border-radius: 5px;
+    text-align: center;
+    font-size: 17px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 30px;
+    box-shadow: 0px 10px 30px -20px black;
+    transition: all 0.2s;
+}
+.two p:nth-child(4):hover {
+    background-color: #a7c137;
+}
+.three {
+    background-color: var(--card-3-background-color);
+    color: var(--card-1-background-color);
+    border-radius: 0 0 var(--border-radius) 0;
+}
+.three p {
+    width: 70%;
+    color: #b9e9e9;
+    line-height: 1.6;
+}
+@media (max-width: 768px) {
+    .three {
+        border-radius: 0 0 5px 5px;
+    }
+    .three p {
+        width: 65%;
+    }
+}
+/* main part end */
+/* footer start */
+footer {
+    padding-top: 30px;
+    z-index: 10;
+}
+footer P {
+    text-align: center;
+    font-size: 13px;
+    margin: 0 auto;
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    background-image: linear-gradient(90deg, #2ab2afff, #c0df34ff);
+    line-height: 1.5;
+    padding-bottom: 10px;
+}
+footer span {
+    font-size: 12px;
+    cursor: pointer;
+    font-weight: 800;
+}
+@media (max-width: 768px) {
+    footer P {
+        width: 200px;
+    }
+}
