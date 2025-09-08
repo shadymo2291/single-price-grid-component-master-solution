@@ -10,7 +10,7 @@
 
 ### Links
 
-- Solution URL:
+- Solution URL: https://github.com/shadymo2291/single-price-grid-component-master-solution
 
 ### Built with
 
@@ -29,18 +29,18 @@ and pseudo-elements and hover effect
 To see how you can add code snippets, see below:
 
 .one p:nth-child(3) {
-color: var(--p_color);
-line-height: 1.7;
+  color: var(--p_color);
+  line-height: 1.7;
 }
 @media (max-width: 768px) {
-.card {
-padding: 25px;
-border-radius: 5px;
-}
-.one {
-grid-column: 1;
-border-radius: 5px 5px 0 0;
-}
+  .card {
+    padding: 25px;
+    border-radius: 5px;
+  }
+  .one {
+    grid-column: 1;
+    border-radius: 5px 5px 0 0;
+  }
 }
 
 ### Continued development
